@@ -4,8 +4,13 @@
   "version": "v3.0.8",
   "commit_sha": "25ea4677650dc27ca1f0abde352f6c3391dd7f83",
   "url": "https://github.com/fabasoad/twilio-voice-call-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/fabasoad/twilio-voice-call-action/v3.0.8/sha256-8ee649733c570be379c8af24bee9e6c1d63e1cb3f50a85309d1afe9c71d2f45a.tar.gz",
+    "sha256": "8ee649733c570be379c8af24bee9e6c1d63e1cb3f50a85309d1afe9c71d2f45a",
+    "size_bytes": 821387
+  }
 }
