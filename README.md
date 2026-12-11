@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.0.6 | [`v3.0.6`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/tree/v3.0.6) | [`be25043`](https://github.com/fabasoad/twilio-voice-call-action/commit/be250438ce98337508c9ab789672cae34880ef51) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/blob/v3.0.6/HARDENING.md) |
 | v3.0.7 | [`v3.0.7`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/tree/v3.0.7) | [`dc32f71`](https://github.com/fabasoad/twilio-voice-call-action/commit/dc32f71a655df48cf6a4ace38b71ba1eb639df07) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/blob/v3.0.7/HARDENING.md) |
 | v3.0.8 | [`v3.0.8`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/tree/v3.0.8) | [`25ea467`](https://github.com/fabasoad/twilio-voice-call-action/commit/25ea4677650dc27ca1f0abde352f6c3391dd7f83) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/blob/v3.0.8/HARDENING.md) |
+| v3.1.0 | [`v3.1.0`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/tree/v3.1.0) | [`57394ad`](https://github.com/fabasoad/twilio-voice-call-action/commit/57394ad6b2bcb3d1f0291a37d2c5b131ad61fa34) | [`HARDENING.md`](https://github.com/chainguard-actions/fabasoad-twilio-voice-call-action/blob/v3.1.0/HARDENING.md) |
 
 ## Privacy
 
